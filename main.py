@@ -2,7 +2,10 @@ from pathlib import Path
 
 
 def main() -> None:
-    line = "Every time you ask what I'm working on in stand-up, my wavefunction collapses to ‘updating Jira.’"
+    line = (
+        "Yes, I have a million qubits, but a million qubits doing error correction "
+        "is just one qubit in a very expensive trench coat."
+    )
     Path("/output/entry.txt").write_text(line, encoding="utf-8")
 
 
